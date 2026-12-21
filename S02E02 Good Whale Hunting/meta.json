@@ -1,0 +1,48 @@
+{
+  "title": "S2E2 - Good Whale Hunting",
+  "description": "S2:E2 — Ketika Merry terdampar di perut seekor paus raksasa, Luffy harus membujuk seorang penjaga mercusuar yang galak untuk menyelamatkan teman-teman dan kapalnya.",
+  "tags": [
+    "Season 2",
+    "S2:E2"
+  ],
+  "sourceFile": "S02E002_GOOD WHALE HUNTING.mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 692,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 736,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S2E2",
+  "createdAt": "2026-01-01T11:51:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
